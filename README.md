@@ -1,0 +1,1 @@
+# oceansmp-resourcepack
